@@ -4,6 +4,8 @@
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
+![RAG Docs Q&A](docs/cover.jpg)
+
 Ask questions about your own PDFs and notes, and get short answers **with citations** to the
 exact passages. It is retrieval augmented generation (RAG) built from first principles:
 chunking, embeddings, a vector store, retrieval with score thresholds, and a grounded prompt.
